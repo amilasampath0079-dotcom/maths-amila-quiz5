@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6 ශ්‍රේණිය ගණිතය (ඉලක්කම් 5 සංඛ්‍යා) - අමිල සම්පත් | INS SCHOOL MATALE</title>
+    <style>
+        body {
+            font-family: 'Iskoola Pota', 'Noto Sans Sinhala', sans-serif;
+            background: #0b132b;
+            color: #ffffff;
+            margin: 0;
+            padding: 15px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            background: #1c2541;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+        }
+        .header-card {
+            background: linear-gradient(135deg, #1d3557, #3a0ca3);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+            border: 2px solid #f0c808;
+        }
+        .header-card h1 {
+            color: #f0c808;
+            margin: 5px 0;
+            font-size: 24px;
+        }
+        .header-card h3 {
+            color: #ffffff;
+            margin: 4px 0;
+            font-size: 18px;
+        }
+        .badge {
+            display: inline-block;
+            background: #f0c808;
+            color: #0b132b;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+        .attempt-banner {
+            background: #2b2d42;
+            border: 1px solid #f0c808;
+            color: #f0c808;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+        .student-input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            border-radius: 8px;
+            border: 2px solid #4361ee;
+            margin-top: 6px;
+            margin-bottom: 18px;
+            font-size: 16px;
+            color: #000000;
+            font-weight: bold;
+        }
+        .question-box {
+            background: #273459;
+            padding: 16px;
+            border-radius: 10px;
+            margin-bottom: 16px;
+            border-left: 5px solid #f0c808;
+        }
+        .q-title {
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #ffffff;
+            font-size: 16px;
+        }
+        .diagram-box {
+            background: #ffffff;
+            color: #0b132b;
+            padding: 12px;
+            border-radius: 8px;
+            margin: 10px 0 14px 0;
+            text-align: center;
+            overflow-x: auto;
+        }
+        .option-label {
+            display: block;
+            background: #1c2541;
+            padding: 10px 14px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            border: 1px solid #3a4a7a;
+            transition: 0.2s;
+        }
+        .option-label:hover {
+            border-color: #f0c808;
+            background: #232f52;
+        }
+        .btn-primary {
+            background: #f0c808;
+            color: #0b132b;
+            border: none;
+            padding: 14px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 17px;
+            width: 100%;
+            margin-top: 10px;
+        }
+        .whatsapp-btn {
+            background: #25d366;
+            color: #ffffff;
+            padding: 12px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 12px;
+            font-size: 16px;
+        }
+        .result-box {
+            background: #132a13;
+            border: 2px solid #4caf50;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .grade-badge {
+            font-size: 32px;
+            font-weight: bold;
+            color: #f0c808;
+            background: #0b132b;
+            display: inline-block;
+            padding: 6px 24px;
+            border-radius: 10px;
+            margin: 8px 0;
+            border: 2px solid #f0c808;
+        }
+        .locked-box {
+            background: #3d0c11;
+            border: 2px solid #e63946;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 15px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 24px;
+            font-size: 13px;
+            color: #adb5bd;
+            border-top: 1px solid #3a4a7a;
+            padding-top: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-card">
+            <span class="badge">6 ශ්‍රේණිය - ගණිතය (නව විෂය නිර්දේශය)</span>
+            <h1>පළමු පාඩම : සංඛ්‍යා</h1>
+            <h3>ඉලක්කම් 5 සංඛ්‍යා, ස්ථානීය අගය සහ සංඛ්‍යා ගොඩනැගීම</h3>
+            <p style="margin:6px 0 0 0; color:#f0c808; font-weight:bold;">අමිල සම්පත් | INS SCHOOL MATALE</p>
+        </div>
+
+        <div id="attempt-info" class="attempt-banner"></div>
+
+        <div id="locked-area" class="locked-box" style="display:none;">
+            <h2 style="color:#ffccd5; margin-top:0;">⚠️ උත්සාහ කිරීමේ වාර ගණන අවසන්!</h2>
+            <p>ඔබට මෙම ප්‍රශ්න පත්‍රයට පිළිතුරු සැපයිය හැකි උපරිම වාර ගණන (<strong>2 වතාවක්</strong>) දැනටමත් සම්පූර්ණ කර ඇත.</p>
+            <div id="last-result-summary"></div>
+        </div>
+
+        <div id="quiz-section">
+            <p style="text-align:center; color:#ced4da; margin-top:0;">
+                ප්‍රශ්න 20 | එක් ප්‍රශ්නයකට ලකුණු 2 බැගින් මුළු ලකුණු 40 කි. (ඇගයීම: A, B, C)
+            </p>
+
+            <label for="student-name"><strong>ශිෂ්‍යයාගේ නම ඇතුළත් කරන්න:</strong></label>
+            <input type="text" id="student-name" class="student-input" placeholder="උදා: කවිඳු සංකල්ප">
+
+            <form id="quiz-form"></form>
+            <button type="button" class="btn-primary" onclick="submitQuiz()">පිළිතුරු භාර දී ඇගයීම බලන්න</button>
+        </div>
+
+        <div id="result-area"></div>
+
+        <div class="footer">
+            අමිල සම්පත් | INS SCHOOL MATALE | WhatsApp: 071-8381690 ❤️
+        </div>
+    </div>
+
+    <script>
+        const STORAGE_KEY = "maths_amila_g6_numbers_attempts_v1";
+        const LAST_RESULT_KEY = "maths_amila_g6_numbers_last_result_v1";
+        const MAX_ATTEMPTS = 2;
+
+        const questions = [
+            {
+                q: "1. පහත දැක්වෙන ඇබකසයෙන් නිරූපණය වන ඉලක්කම් 5 සංඛ්‍යාව කුමක්ද?",
+                diagram: `
+                    <svg width="260" height="125" viewBox="0 0 260 125">
+                        <rect x="20" y="95" width="220" height="10" fill="#1d3557" rx="3"/>
+                        <!-- කූරු 5 -->
+                        <line x1="45" y1="20" x2="45" y2="95" stroke="#495057" stroke-width="3"/>
+                        <line x1="88" y1="20" x2="88" y2="95" stroke="#495057" stroke-width="3"/>
+                        <line x1="131" y1="20" x2="131" y2="95" stroke="#495057" stroke-width="3"/>
+                        <line x1="174" y1="20" x2="174" y2="95" stroke="#495057" stroke-width="3"/>
+                        <line x1="217" y1="20" x2="217" y2="95" stroke="#495057" stroke-width="3"/>
+                        <!-- දස දහස් (3) -->
+                        <circle cx="45" cy="87" r="6" fill="#e63946"/>
+                        <circle cx="45" cy="73" r="6" fill="#e63946"/>
+                        <circle cx="45" cy="59" r="6" fill="#e63946"/>
+                        <!-- දහස් (0) -->
+                        <!-- සිය (4) -->
+                        <circle cx="131" cy="87" r="6" fill="#2a9d8f"/>
+                        <circle cx="131" cy="73" r="6" fill="#2a9d8f"/>
+                        <circle cx="131" cy="59" r="6" fill="#2a9d8f"/>
+                        <circle cx="131" cy="45" r="6" fill="#2a9d8f"/>
+                        <!-- දහය (2) -->
+                        <circle cx="174" cy="87" r="6" fill="#4361ee"/>
+                        <circle cx="174" cy="73" r="6" fill="#4361ee"/>
+                        <!-- එක (5) -->
+                        <circle cx="217" cy="87" r="6" fill="#f4a261"/>
+                        <circle cx="217" cy="73" r="6" fill="#f4a261"/>
+                        <circle cx="217" cy="59" r="6" fill="#f4a261"/>
+                        <circle cx="217" cy="45" r="6" fill="#f4a261"/>
+                        <circle cx="217" cy="31" r="6" fill="#f4a261"/>
+                        <text x="45" y="118" font-size="10" text-anchor="middle" font-weight="bold">ද.දහස්</text>
+                        <text x="88" y="118" font-size="10" text-anchor="middle" font-weight="bold">දහස්</text>
+                        <text x="131" y="118" font-size="10" text-anchor="middle" font-weight="bold">සිය</text>
+                        <text x="174" y="118" font-size="10" text-anchor="middle" font-weight="bold">දහය</text>
+                        <text x="217" y="118" font-size="10" text-anchor="middle" font-weight="bold">එක</text>
+                    </svg>
+                `,
+                opts: ["34 250", "30 425", "30 452", "34 025"],
+                ans: 1
+            },
+            {
+                q: "2. 'හතළිස් පන්දහස් හයසිය අට' සංඛ්‍යාංකයෙන් ලියූ විට නිවැරදි පිළිතුර කුමක්ද?",
+                opts: ["45 680", "45 068", "45 608", "40 568"],
+                ans: 2
+            },
+            {
+                q: "3. 78 492 යන සංඛ්‍යාවේ '8' ඉලක්කම පිහිටි ස්ථානය කුමක්ද?",
+                opts: ["දස දහස් ස්ථානය", "දහස් ස්ථානය", "සිය ස්ථානය", "දහය ස්ථානය"],
+                ans: 1
+            },
+            {
+                q: "4. 63 519 යන සංඛ්‍යාවේ '6' ඉලක්කමෙන් නිරූපණය වන ස්ථානීය අගය කොපමණද?",
+                opts: ["600", "6 000", "60 000", "60"],
+                ans: 2
+            },
+            {
+                q: "5. 52 748 යන සංඛ්‍යාව විහිදුවා ලියූ විට නිවැරදි ප්‍රකාශය කුමක්ද?",
+                opts: [
+                    "50 000 + 2 000 + 700 + 40 + 8",
+                    "5 000 + 200 + 70 + 48",
+                    "50 000 + 200 + 70 + 4 + 8",
+                    "50 000 + 2 000 + 70 + 40 + 8"
+                ],
+                ans: 0
+            },
+            {
+                q: "6. 80 000 + 4 000 + 90 + 3 යන ප්‍රකාශනයට අදාළ සංඛ්‍යාව කුමක්ද?",
+                opts: ["84 930", "84 093", "80 493", "84 903"],
+                ans: 1
+            },
+            {
+                q: "7. පහත දැක්වෙන ඉලක්කම් 5 කාඩ්පත් සියල්ලම එක් වරක් පමණක් භාවිත කර සෑදිය හැකි විශාලතම සංඛ්‍යාව කුමක්ද?",
+                diagram: `
+                    <svg width="260" height="55" viewBox="0 0 260 55">
+                        <rect x="15" y="10" width="38" height="36" rx="6" fill="#f0c808" stroke="#0b132b" stroke-width="2"/>
+                        <text x="34" y="34" font-size="18" font-weight="bold" text-anchor="middle">4</text>
+                        <rect x="63" y="10" width="38" height="36" rx="6" fill="#f0c808" stroke="#0b132b" stroke-width="2"/>
+                        <text x="82" y="34" font-size="18" font-weight="bold" text-anchor="middle">9</text>
+                        <rect x="111" y="10" width="38" height="36" rx="6" fill="#f0c808" stroke="#0b132b" stroke-width="2"/>
+                        <text x="130" y="34" font-size="18" font-weight="bold" text-anchor="middle">1</text>
+                        <rect x="159" y="10" width="38" height="36" rx="6" fill="#f0c808" stroke="#0b132b" stroke-width="2"/>
+                        <text x="178" y="34" font-size="18" font-weight="bold" text-anchor="middle">7</text>
+                        <rect x="207" y="10" width="38" height="36" rx="6" fill="#f0c808" stroke="#0b132b" stroke-width="2"/>
+                        <text x="226" y="34" font-size="18" font-weight="bold" text-anchor="middle">0</text>
+                    </svg>
+                `,
+                opts: ["97 401", "97 410", "94 710", "97 140"],
+                ans: 1
+            },
+            {
+                q: "8. 5, 0, 8, 2, 6 යන ඉලක්කම් සියල්ලම එක් වරක් බැගින් යොදා සෑදිය හැකි කුඩාම ඉලක්කම් 5 සංඛ්‍යාව කුමක්ද?",
+                opts: ["02 568", "25 068", "20 568", "20 586"],
+                ans: 2
+            },
+            {
+                q: "9. 3, 7, 1, 9, 4 යන ඉලක්කම් භාවිත කර සෑදිය හැකි විශාලතම ඔත්තේ සංඛ්‍යාව කුමක්ද?",
+                opts: ["97 431", "97 413", "97 341", "97 143"],
+                ans: 0
+            },
+            {
+                q: "10. 6, 2, 9, 5, 8 යන ඉලක්කම් සියල්ලම යොදා සෑදිය හැකි කුඩාම ඉරට්ටේ සංඛ්‍යාව කුමක්ද?",
+                opts: ["25 689", "25 698", "25 896", "25 968"],
+                ans: 1
+            },
+            {
+                q: "11. ඉලක්කම් 5 කින් යුත් කුඩාම සංඛ්‍යාව කුමක්ද?",
+                opts: ["11 111", "10 001", "10 000", "99 999"],
+                ans: 2
+            },
+            {
+                q: "12. ඉලක්කම් 5 කින් යුත් විශාලතම සංඛ්‍යාවට 1 ක් එකතු කළ විට ලැබෙන පිළිතුර කුමක්ද?",
+                opts: ["10 000", "99 998", "100 000", "90 000"],
+                ans: 2
+            },
+            {
+                q: "13. 46 285 යන සංඛ්‍යාවේ දහස් ස්ථානයේ ඇති ඉලක්කමේ අගයත්, සිය ස්ථානයේ ඇති ඉලක්කමේ අගයත් අතර වෙනස කීයද?",
+                opts: ["4", "5 800", "6 200", "5 200"],
+                ans: 1
+            },
+            {
+                q: "14. පහත දැක්වෙන සංඛ්‍යා අතුරින් විශාලතම සංඛ්‍යාව තෝරන්න.",
+                opts: ["67 890", "67 980", "67 809", "67 098"],
+                ans: 1
+            },
+            {
+                q: "15. පහත දැක්වෙන අසමානතා අතුරින් නිවැරදි ප්‍රකාශය කුමක්ද?",
+                opts: [
+                    "54 321 < 54 231",
+                    "81 095 > 81 905",
+                    "39 405 < 39 450",
+                    "70 500 > 75 000"
+                ],
+                ans: 2
+            },
+            {
+                q: "16. 28 450, 28 540, 28 045, 28 405 යන සංඛ්‍යා ආරෝහණ පිළිවෙළට (කුඩා සිට විශාල දක්වා) සැකසූ විට නිවැරදි පිළිතුර කුමක්ද?",
+                opts: [
+                    "28 045, 28 405, 28 450, 28 540",
+                    "28 540, 28 450, 28 405, 28 045",
+                    "28 045, 28 450, 28 405, 28 540",
+                    "28 405, 28 045, 28 450, 28 540"
+                ],
+                ans: 0
+            },
+            {
+                q: "17. 50 000 ට වඩා 1 ක් අඩු සංඛ්‍යාව කුමක්ද?",
+                opts: ["49 990", "49 099", "49 999", "40 999"],
+                ans: 2
+            },
+            {
+                q: "18. 34 672 යන සංඛ්‍යාව ආසන්න දහයට වැටයූ විට ලැබෙන අගය කුමක්ද?",
+                opts: ["34 680", "34 670", "34 700", "35 000"],
+                ans: 1
+            },
+            {
+                q: "19. 62 485 යන සංඛ්‍යාව ආසන්න සියයට වැටයූ විට ලැබෙන පිළිතුර කුමක්ද?",
+                opts: ["62 400", "62 500", "62 000", "63 000"],
+                ans: 1
+            },
+            {
+                q: "20. දස දහස් 7 ක්, සිය 5 ක් සහ එක 9 කින් සෑදෙන ඉලක්කම් 5 සංඛ්‍යාව කුමක්ද?",
+                opts: ["75 009", "70 590", "70 509", "75 900"],
+                ans: 2
+            }
+        ];
+
+        function getAttempts() {
+            return parseInt(localStorage.getItem(STORAGE_KEY) || "0", 10);
+        }
+
+        function initPage() {
+            const attempts = getAttempts();
+            const remaining = MAX_ATTEMPTS - attempts;
+            const infoEl = document.getElementById("attempt-info");
+
+            if (attempts >= MAX_ATTEMPTS) {
+                infoEl.innerHTML = "ඔබේ උත්සාහ කිරීමේ වාර 2ම අවසන් වී ඇත (0 / 2 ඉතිරිව ඇත)";
+                document.getElementById("quiz-section").style.display = "none";
+                document.getElementById("locked-area").style.display = "block";
+                const lastRes = localStorage.getItem(LAST_RESULT_KEY);
+                if (lastRes) {
+                    document.getElementById("last-result-summary").innerHTML = lastRes;
+                }
+                return;
+            }
+
+            infoEl.innerHTML = `ඔබට මෙම ප්‍රශ්න පත්‍රය සඳහා ඉතිරිව ඇති උත්සාහ වාර ගණන: ${remaining} / ${MAX_ATTEMPTS}`;
+            renderQuestions();
+        }
+
+        function renderQuestions() {
+            const formEl = document.getElementById("quiz-form");
+            let html = "";
+            questions.forEach((item, idx) => {
+                html += `<div class="question-box"><div class="q-title">${item.q}</div>`;
+                if (item.diagram) {
+                    html += `<div class="diagram-box">${item.diagram}</div>`;
+                }
+                item.opts.forEach((opt, optIdx) => {
+                    const letter = ["අ", "ආ", "ඇ", "ඈ"][optIdx];
+                    html += `
+                        <label class="option-label">
+                            <input type="radio" name="q${idx}" value="${optIdx}"> ${letter}) ${opt}
+                        </label>
+                    `;
+                });
+                html += `</div>`;
+            });
+            formEl.innerHTML = html;
+        }
+
+        function submitQuiz() {
+            const currentAttempts = getAttempts();
+            if (currentAttempts >= MAX_ATTEMPTS) {
+                alert("ඔබට උත්සාහ කළ හැකි උපරිම වාර ගණන (2 වතාවක්) අවසන් වී ඇත.");
+                initPage();
+                return;
+            }
+
+            const studentName = document.getElementById("student-name").value.trim();
+            if (!studentName) {
+                alert("කරුණාකර පළමුව ශිෂ්‍යයාගේ නම ඇතුළත් කරන්න!");
+                document.getElementById("student-name").focus();
+                return;
+            }
+
+            let correctCount = 0;
+            questions.forEach((item, idx) => {
+                const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+                if (selected && parseInt(selected.value, 10) === item.ans) {
+                    correctCount++;
+                }
+            });
+
+            const totalMarks = questions.length * 2;
+            const earnedMarks = correctCount * 2;
+            const percentage = Math.round((earnedMarks / totalMarks) * 100);
+
+            let gradeLetter = "C";
+            if (percentage >= 75) gradeLetter = "A";
+            else if (percentage >= 60) gradeLetter = "B";
+            else if (percentage >= 40) gradeLetter = "C";
+            else gradeLetter = "S (තවදුරටත් පුහුණු වන්න)";
+
+            const newAttempts = currentAttempts + 1;
+            localStorage.setItem(STORAGE_KEY, newAttempts.toString());
+
+            const waMessage = encodeURIComponent(
+                `ආයුබෝවන් ගුරුතුමා (අමිල සම්පත් - INS SCHOOL MATALE),\n` +
+                `6 ශ්‍රේණිය ගණිතය (පළමු පාඩම - ඉලක්කම් 5 සංඛ්‍යා)\n` +
+                `ශිෂ්‍යයාගේ නම: ${studentName}\n` +
+                `උත්සාහ වාරය: ${newAttempts} / ${MAX_ATTEMPTS}\n` +
+                `නිවැරදි පිළිතුරු: ${correctCount} / ${questions.length}\n` +
+                `මුළු ලකුණු: ${earnedMarks} / ${totalMarks} (${percentage}%)\n` +
+                `ඇගයීම (සාමාර්ථය): ${gradeLetter}`
+            );
+
+            const resultHTML = `
+                <div class="result-box">
+                    <h2 style="color:#4caf50; margin-top:0;">ඔබේ ඇගයීම් ප්‍රතිඵලය</h2>
+                    <p><strong>ශිෂ්‍යයාගේ නම:</strong> ${studentName}</p>
+                    <p><strong>භාවිත කළ උත්සාහ වාරය:</strong> ${newAttempts} / ${MAX_ATTEMPTS}</p>
+                    <p><strong>නිවැරදි පිළිතුරු:</strong> ${correctCount} / ${questions.length}</p>
+                    <p><strong>මුළු ලකුණු:</strong> ${earnedMarks} / ${totalMarks} (${percentage}%)</p>
+                    <div class="grade-badge">සාමාර්ථය: ${gradeLetter}</div>
+                    <br>
+                    <a href="https://wa.me/94718381690?text=${waMessage}" target="_blank" class="whatsapp-btn">
+                        📤 ප්‍රතිඵලය WhatsApp හරහා ගුරුතුමාට යවන්න (071-8381690)
+                    </a>
+                </div>
+            `;
+
+            localStorage.setItem(LAST_RESULT_KEY, resultHTML);
+            document.getElementById("result-area").innerHTML = resultHTML;
+
+            if (newAttempts >= MAX_ATTEMPTS) {
+                document.getElementById("quiz-section").style.display = "none";
+                document.getElementById("attempt-info").innerHTML = "ඔබේ උත්සාහ කිරීමේ වාර 2ම අවසන් වී ඇත (0 / 2 ඉතිරිව ඇත)";
+            } else {
+                document.getElementById("attempt-info").innerHTML = `ඔබට ඉතිරිව ඇති උත්සාහ වාර ගණන: ${MAX_ATTEMPTS - newAttempts} / ${MAX_ATTEMPTS}`;
+            }
+
+            document.getElementById("result-area").scrollIntoView({ behavior: "smooth" });
+        }
+
+        initPage();
+    </script>
+</body>
+</html>
